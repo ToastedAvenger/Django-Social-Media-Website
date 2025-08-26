@@ -1,6 +1,6 @@
 # Django Social Media Website
-![App Screenshot](public/sign-in.png)
-![App Screenshot](public/create-user.png)
+![App Screenshot](snapshots/sign-in.png)
+![App Screenshot](snapshots/create-user.png)
 
 ---
 
